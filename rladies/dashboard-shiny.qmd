@@ -1,0 +1,108 @@
+---
+title: "RLadies+ Interactive Dashboard"
+format:
+  glamour-dashboard:
+    orientation: rows
+    nav-buttons:
+      - icon: github
+        href: https://github.com/rladies
+server: shiny
+---
+
+```{r}
+#| context: setup
+library(ggplot2)
+
+thematic::thematic_shiny(
+  bg = "auto", fg = "auto", accent = "#881ef9",
+  font = thematic::font_spec("Poppins", scale = 1)
+)
+
+chapters <- data.frame(
+  country = c("United States", "Brazil", "Turkey", "Argentina",
+              "India", "United Kingdom", "Spain", "France",
+              "Colombia", "Germany"),
+  count = c(52, 18, 14, 12, 11, 10, 9, 8, 7, 7)
+)
+
+growth <- data.frame(
+  year = 2016:2025,
+  chapters = c(30, 55, 85, 110, 130, 145, 165, 185, 200, 219)
+)
+```
+
+## Row {height="25%"}
+
+```{r}
+#| content: valuebox
+#| title: "Active Chapters"
+list(value = "219", color = "primary", icon = "geo-alt-fill")
+```
+
+```{r}
+#| content: valuebox
+#| title: "Countries"
+list(value = "63", color = "secondary", icon = "globe")
+```
+
+```{r}
+#| content: valuebox
+#| title: "Community Members"
+list(value = "100K+", color = "info", icon = "people-fill")
+```
+
+```{r}
+#| content: valuebox
+#| title: "Events in 2025"
+list(value = "1,247", color = "primary", icon = "calendar-event")
+```
+
+## Row {height="75%"}
+
+### Column {width="30%"}
+
+```{r}
+sliderInput("top_n", "Show top N countries:",
+  min = 3, max = 10, value = 7
+)
+selectInput("accent", "Accent colour:",
+  choices = c("Purple" = "#881ef9", "Rose" = "#ff5b92", "Blue" = "#0f55cc")
+)
+```
+
+### Column {width="70%"}
+
+#### Row {height="50%"}
+
+```{r}
+#| title: "Chapters by Country"
+plotOutput("chapter_plot")
+```
+
+#### Row {height="50%"}
+
+```{r}
+#| title: "Growth Over Time"
+plotOutput("growth_plot")
+```
+
+```{r}
+#| context: server
+output$chapter_plot <- renderPlot({
+  top <- chapters[order(-chapters$count), ][seq_len(input$top_n), ]
+
+  ggplot(top, aes(count, reorder(country, count))) +
+    geom_col(fill = input$accent, width = 0.7) +
+    geom_text(aes(label = count), hjust = -0.3, size = 4) +
+    scale_x_continuous(expand = expansion(mult = c(0, 0.15))) +
+    labs(x = NULL, y = NULL)
+})
+
+output$growth_plot <- renderPlot({
+  ggplot(growth, aes(year, chapters)) +
+    geom_line(colour = input$accent, linewidth = 1.2) +
+    geom_point(colour = "#ff5b92", size = 3) +
+    scale_x_continuous(breaks = 2016:2025) +
+    labs(x = NULL, y = "Total Chapters")
+})
+```

@@ -1,0 +1,128 @@
+---
+title: "RLadies+ Document Template"
+subtitle: "An example document using the RLadies+ brand"
+author: "RLadies+ Global"
+date: today
+format:
+  glamour-html: default
+toc: true
+---
+
+## Welcome to RLadies+
+
+RLadies+ is a worldwide organization whose mission is to promote
+gender diversity in the R community. We achieve this through meetups,
+mentorship, and community-driven learning.
+
+Visit our website at [rladies.org](https://rladies.org) to learn more
+about our global network of chapters.
+
+## Getting Started
+
+Here are the key ways to get involved:
+
+- **Attend a meetup** in your local chapter
+- **Start a chapter** if there isn't one nearby
+- **Contribute** to open-source RLadies+ projects
+- **Mentor** or be mentored through our programs
+
+### Step-by-Step
+
+1. Find your nearest chapter on the [directory](https://rladies.org/directory/)
+2. Join the community Slack workspace
+3. Attend your first event
+4. Share what you've learned
+
+## Code Examples
+
+RLadies+ meetups often feature live coding. Here's a quick example using R:
+
+```r
+library(ggplot2)
+
+rladies_purple <- "#881ef9"
+
+ggplot(mpg, aes(displ, hwy, colour = class)) +
+  geom_point(size = 3) +
+  theme_minimal() +
+  labs(
+    title = "Fuel Efficiency by Engine Size",
+    x = "Engine Displacement (L)",
+    y = "Highway MPG"
+  )
+```
+
+You can also use inline code like `mean(x)` to reference R functions.
+
+## Callouts
+
+::: {.callout-note}
+## Join the community
+RLadies+ welcomes all people who identify as a gender minority,
+including but not limited to cis/trans women, trans men, non-binary,
+genderqueer, and agender individuals.
+:::
+
+::: {.callout-tip}
+## Pro tip
+Use the RLadies+ Quarto extension in your documents and presentations
+to maintain consistent branding across your chapter's materials.
+:::
+
+::: {.callout-warning}
+## Code of Conduct
+All RLadies+ events and online spaces are governed by our
+[Code of Conduct](https://rladies.org/coc/). Please review it
+before participating.
+:::
+
+## Data Tables
+
+| Chapter       | Country        | Founded | Members |
+|---------------|----------------|---------|--------:|
+| San Francisco | United States  | 2012    |    2500 |
+| London        | United Kingdom | 2016    |    1800 |
+| Buenos Aires  | Argentina      | 2017    |    1200 |
+| Taipei        | Taiwan         | 2014    |     900 |
+
+: Example RLadies+ chapters worldwide {.striped .hover}
+
+## R-Logo Submark
+
+The R+ submark can frame images, matching the website branding.
+
+:::: {.columns}
+
+::: {.column width="50%"}
+### With Image
+
+::: {.rlogo image="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=400" width="200px"}
+:::
+:::
+
+::: {.column width="50%"}
+### Solid Color
+
+::: {.rlogo width="200px" color="#881ef9"}
+:::
+:::
+
+::::
+
+## Blockquote
+
+> "The RLadies+ community has been instrumental in my growth as a data
+> scientist. The supportive environment makes learning R accessible to
+> everyone."
+>
+> --- An RLadies+ member
+
+## Summary
+
+This template demonstrates the RLadies+ brand applied to a Quarto HTML
+document. The purple primary color, Poppins typography, and clean design
+create a professional, recognisable identity for RLadies+ materials.
+
+---
+
+^[This document was created using the `glamour` Quarto extension.]

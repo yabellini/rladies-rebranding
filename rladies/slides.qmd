@@ -1,0 +1,215 @@
+---
+title: "RLadies+"
+subtitle: "A template for chapter presentations"
+author: "Your Name"
+date: today
+format:
+  glamour-revealjs:
+    footer: "RLadies+ | rladies.org"
+    slide-number: true
+    logo: _extensions/glamour/logos/logo-horizontal.svg
+    logo-alt: "RLadies+ logo"
+    title-slide-attributes:
+      class: elaborate-title
+      # Purple title: data-background-color: "#881ef9"
+      # Dark title:   data-background-color: "#2f2f30"
+---
+
+## Welcome to RLadies+ {.title-bar}
+
+RLadies+ is a worldwide organisation promoting gender diversity
+in the R community.
+
+- Founded in San Francisco in 2012
+- Active in 60+ countries
+- Open to all underrepresented genders in tech
+
+## Title Slide Variants {.title-bar}
+
+The `elaborate-title` class supports three background themes:
+
+- **Default** (lavender) — no extra attribute needed
+- **Purple** — add `data-background-color: "#881ef9"`
+- **Dark** — add `data-background-color: "#2f2f30"`
+
+```yaml
+title-slide-attributes:
+  class: elaborate-title
+  data-background-color: "#881ef9"
+```
+
+# Our Mission
+
+## What We Do {.title-bar}
+
+> To promote gender diversity in the R community by encouraging,
+> inspiring, and empowering people of genders currently
+> underrepresented in the R community.
+
+## Getting Involved {.title-bar}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+### Attend
+
+- Local meetups
+- Online workshops
+- Annual conferences
+:::
+
+::: {.column width="50%"}
+### Contribute
+
+- Open-source projects
+- Teaching & mentoring
+- Community organising
+:::
+
+::::
+
+## Our Impact {.title-bar}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+### Global Reach
+
+Chapters in over 60 countries, with thousands
+of active members worldwide.
+:::
+
+::: {.column width="50%"}
+### Community Growth
+
+A growing network of R practitioners and
+data science professionals.
+:::
+
+::::
+
+## We grow together. {.statement}
+
+Join a chapter near you — or start your own.
+
+## Code Example {.title-bar}
+
+```r
+library(dplyr)
+library(ggplot2)
+
+rladies_chapters |>
+  count(country, sort = TRUE) |>
+  slice_head(n = 10) |>
+  ggplot(aes(n, reorder(country, n))) +
+  geom_col(fill = "#881ef9") +
+  labs(
+    title = "Top 10 Countries by Chapter Count",
+    x = "Number of Chapters",
+    y = NULL
+  ) +
+  theme_minimal()
+```
+
+## Resources {.title-bar}
+
+::: {.callout-tip}
+## Useful Links
+
+- Website: [rladies.org](https://rladies.org)
+- GitHub: [github.com/rladies](https://github.com/rladies)
+- Guide: [guide.rladies.org](https://guide.rladies.org)
+:::
+
+## R-Logo Submark {.title-bar}
+
+The R+ submark can frame images, matching the website branding.
+
+:::: {.columns}
+
+::: {.column width="50%"}
+### With Image
+
+::: {.rlogo image="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=400" width="240px"}
+:::
+:::
+
+::: {.column width="50%"}
+### Solid Color
+
+::: {.rlogo width="240px" color="#881ef9"}
+:::
+:::
+
+::::
+
+# Resources & Links {.elaborate-section}
+
+# Purple Theme {background-color="#881ef9"}
+
+## Purple Content Slide {.title-bar background-color="#881ef9"}
+
+Content slides can use a **purple background** for emphasis.
+
+- The title bar inverts to lavender on purple
+- Text automatically becomes light
+- Links use lighter purple tones
+
+## Purple Two-Column {.title-bar background-color="#881ef9"}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+### First Point
+
+Lorem ipsum dolor sit amet, consectetur
+adipiscing elit.
+:::
+
+::: {.column width="50%"}
+### Second Point
+
+Sed ut perspiciatis unde omnis iste natus
+error sit voluptatem.
+:::
+
+::::
+
+# Dark Theme {background-color="#2f2f30"}
+
+## Dark Content Slide {.title-bar background-color="#2f2f30"}
+
+The **dark theme** works well for evening events or
+high-contrast needs.
+
+- Same content structure, different mood
+- Purple title bar stays vibrant
+- Great for code-heavy presentations
+
+## Dark Two-Column {.title-bar background-color="#2f2f30"}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+### First Point
+
+Lorem ipsum dolor sit amet, consectetur
+adipiscing elit.
+:::
+
+::: {.column width="50%"}
+### Second Point
+
+Sed ut perspiciatis unde omnis iste natus
+error sit voluptatem.
+:::
+
+::::
+
+##
+
+::: {.r-fit-text}
+**Thank you!**
+:::
+
+[rladies.org](https://rladies.org) | [github.com/rladies](https://github.com/rladies)

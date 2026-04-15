@@ -1,0 +1,9 @@
+---
+title: "Certificate of Completion"
+format:
+  glamour-typst:
+    certificate: true
+    certificate-recipient: "Name Surname"
+    certificate-description: 'for completing the seminar called "Name of seminar or event" at this place or online on DD/MM/YYYY.'
+    certificate-footer: "Rladies.org \u2022 info@rladies.org \u2022 regional chapter link or other links and logos here"
+---

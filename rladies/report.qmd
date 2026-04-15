@@ -1,0 +1,54 @@
+---
+title: "RLadies+ Report"
+subtitle: "An example PDF report using the RLadies+ brand"
+author: "RLadies+ Global"
+date: today
+format:
+  glamour-typst:
+    title-style: elaborate
+---
+
+## Introduction
+
+RLadies+ is a worldwide organization whose mission is to promote
+gender diversity in the R community. This report template provides
+a branded starting point for chapter reports, workshop handouts,
+and other RLadies+ documents.
+
+## Community Overview
+
+RLadies+ chapters span the globe, bringing together people who
+use R for data science, statistics, and research.
+
+| Chapter       | Country        | Founded | Members |
+|---------------|----------------|---------|--------:|
+| San Francisco | United States  | 2012    |    2500 |
+| London        | United Kingdom | 2016    |    1800 |
+| Buenos Aires  | Argentina      | 2017    |    1200 |
+| Taipei        | Taiwan         | 2014    |     900 |
+
+: Selected RLadies+ chapters worldwide
+
+## Code Example
+
+```r
+library(ggplot2)
+
+ggplot(mtcars, aes(wt, mpg)) +
+  geom_point(colour = "#881ef9", size = 3) +
+  theme_minimal() +
+  labs(
+    title = "Vehicle Weight vs Fuel Efficiency",
+    x = "Weight (1000 lbs)",
+    y = "Miles per Gallon"
+  )
+```
+
+## Summary
+
+This template demonstrates the RLadies+ brand applied to a Typst PDF
+document. The Poppins typography and purple accent color create a
+professional, recognisable identity.
+
+> "RLadies+ has transformed how we build inclusive data science
+> communities around the world."

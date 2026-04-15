@@ -1,0 +1,50 @@
+---
+title: "Title looks like this"
+author: "RLadies+ Global"
+date: today
+format:
+  glamour-typst:
+    letterhead: true
+    letterhead-details: "Details relevant to this document, or regional chapter(s) details"
+---
+
+# Heading 1 looks like this
+
+## Heading 2 looks like this
+
+### Heading 3 looks like this
+
+#### Heading 4 looks like this
+
+##### Heading 5 looks like this
+
+Main text looks like this. If you need to emphasize, use **Bold text**
+and avoid Italics or All-caps cause these are not accessible.
+
+This is how you use the letterhead template:
+
+1. Set `letterhead: true` in your document YAML
+2. Customise `letterhead-details` with your chapter name or other info
+3. Write your content as normal
+4. Render with `quarto render`
+
+## Code Example
+
+```r
+library(ggplot2)
+
+ggplot(mpg, aes(displ, hwy)) +
+  geom_point(colour = "#881ef9") +
+  theme_minimal()
+```
+
+## A Table
+
+| Chapter       | Country        | Founded |
+|---------------|----------------|---------|
+| San Francisco | United States  | 2012    |
+| London        | United Kingdom | 2016    |
+| Oslo          | Norway         | 2018    |
+
+> "RLadies+ has transformed how we build inclusive data science
+> communities around the world."

@@ -1,0 +1,24 @@
+---
+title: "My Presentation"
+subtitle: "A chapter presentation"
+author: "Your Name"
+date: today
+format:
+  glamour-revealjs:
+    footer: "RLadies+ | rladies.org"
+    slide-number: true
+    title-slide-attributes:
+      class: elaborate-title
+---
+
+## Welcome {.title-bar}
+
+Start writing your presentation here.
+
+- Point one
+- Point two
+- Point three
+
+## Key Message {.statement}
+
+Your impactful statement goes here.

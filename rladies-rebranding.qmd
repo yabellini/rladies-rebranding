@@ -1,0 +1,97 @@
+---
+title: "From R-Ladies to RLadies+"
+subtitle: "Our Rebranding Journey"
+format:
+  glamour-revealjs:
+    footer: "RLadies+ Global | rladies.org"
+    slide-number: true
+    progress: true
+    transition: slide
+    background-transition: fade
+filters:
+  - timeline    
+---
+
+## The Process: How We Got Here {.smaller}
+
+::: {.timeline .vertical-alt .tl-label-banner}
+
+::: {.event data-label="Jan-Apr 2024" style="--tl-color-accent: #88398a;"}
+Design Open Discussion Process <br>
+Setup infrastructure <br>
+Invite moderators
+:::
+
+::: {.event data-label="Apr 2024" style="--tl-color-accent: #88398a;"}
+**GitHub Discussion Opens**
+:::
+
+::: {.event data-label="Jun 2024" style="--tl-color-accent: #b565b7;"}
+**3 Months of Structured Conversation**
+:::
+
+::: {.event data-label="Nov 2024" style="--tl-color-accent: #5e2661;"}
+Unanimous Board Decision
+:::
+
+:::
+
+## The Process: How We Got Here {.smaller}
+
+::: {.timeline .vertical-alt .tl-label-banner}
+
+::: {.event data-label="Mar 2025" style="--tl-color-accent: #88398a;"}
+**Official Announcement and Call for Graphic Design Proposals**
+:::
+
+::: {.event data-label="May 2025" style="--tl-color-accent: #88398a;"}
+Proposals reviews, interviews and graphic designer selection
+:::
+
+::: {.event data-label="Jun-Jul 2025" style="--tl-color-accent: #88398a;"}
+Variety of ideas draft and review loops. Fine-tuning of a narrowed down number of options.
+:::
+
+::: {.event data-label="Aug Oct 2025" style="--tl-color-accent: #b565b7;"}
+Rebranding Focus Group Feedback 
+:::
+
+:::
+
+
+## The Process: How We Got Here {.smaller}
+
+::: {.timeline .vertical-alt .tl-label-banner}
+
+::: {.event data-label="Nov Dec 2025" style="--tl-color-accent: #88398a;"}
+Development of branding guidelines and assets <br>
+Development of R packages and other resoursces to support the transition
+:::
+
+::: {.event data-label="Jan-Apr 2026" style="--tl-color-accent: #88398a;"}
+Feedback loop for assets and guidelines <br>
+Apply the new branding to Global resources
+:::
+
+::: {.event data-label="Apr 2026" style="--tl-color-accent: #b565b7;"}
+Prepare everything to official launch
+Launch event
+:::
+
+:::
+
+---
+
+## The Mission Hasn't Changed 
+
+::: {.closing-block}
+
+> *"The + doesn't change our direction.*
+> *It makes our direction visible."*
+
+---
+
+We are deeply grateful to everyone who participated in this process — to those who brought the issue to our attention, engaged in the discussion, moderated it, provided feedback, and to those who will be using this new brand.
+
+
+:::

@@ -1,0 +1,100 @@
+---
+title: "RLadies+ Community Dashboard"
+format:
+  glamour-dashboard:
+    orientation: rows
+    nav-buttons:
+      - icon: github
+        href: https://github.com/rladies
+      - icon: globe
+        href: https://rladies.org
+---
+
+```{r}
+#| include: false
+library(ggplot2)
+```
+
+## Row {height="25%"}
+
+```{r}
+#| content: valuebox
+#| title: "Active Chapters"
+list(
+  value = "219",
+  color = "primary",
+  icon = "geo-alt-fill"
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Countries"
+list(
+  value = "63",
+  color = "secondary",
+  icon = "globe"
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Community Members"
+list(
+  value = "100K+",
+  color = "info",
+  icon = "people-fill"
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Events in 2025"
+list(
+  value = "1,247",
+  color = "primary",
+  icon = "calendar-event"
+)
+```
+
+## Row {height="75%"}
+
+### Column {width="60%"}
+
+```{r}
+#| title: "Top 10 Countries by Chapter Count"
+chapters <- data.frame(
+  country = c("United States", "Brazil", "Turkey", "Argentina",
+              "India", "United Kingdom", "Spain", "France",
+              "Colombia", "Germany"),
+  count = c(52, 18, 14, 12, 11, 10, 9, 8, 7, 7)
+)
+
+ggplot(chapters, aes(count, reorder(country, count))) +
+  geom_col(fill = "#881ef9", width = 0.7) +
+  geom_text(aes(label = count), hjust = -0.3, size = 3.5,
+            colour = "#2f2f30") +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.15))) +
+  labs(x = NULL, y = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(panel.grid.major.y = element_blank(), panel.grid.minor = element_blank())
+```
+
+### Column {width="40%"}
+
+```{r}
+#| title: "Growth Over Time"
+growth <- data.frame(
+  year = 2016:2025,
+  chapters = c(30, 55, 85, 110, 130, 145, 165, 185, 200, 219),
+  type = rep(c("Established", "New"), each = 5)
+)
+
+ggplot(growth, aes(year, chapters)) +
+  geom_line(colour = "#881ef9", linewidth = 1.2) +
+  geom_point(colour = "#ff5b92", size = 3) +
+  scale_x_continuous(breaks = 2016:2025) +
+  labs(x = NULL, y = "Total Chapters") +
+  theme_minimal(base_size = 13) +
+  theme(panel.grid.minor = element_blank())
+```
