@@ -52,7 +52,7 @@ Proposals reviews, interviews and graphic designer selection
 Variety of ideas draft and review loops. Fine-tuning of a narrowed down number of options.
 :::
 
-::: {.event data-label="Aug Oct 2025" style="--tl-color-accent: #b565b7;"}
+::: {.event data-label="Aug-Oct 2025" style="--tl-color-accent: #b565b7;"}
 Rebranding Focus Group Feedback 
 :::
 
@@ -63,7 +63,7 @@ Rebranding Focus Group Feedback
 
 ::: {.timeline .vertical-alt .tl-label-banner}
 
-::: {.event data-label="Nov Dec 2025" style="--tl-color-accent: #88398a;"}
+::: {.event data-label="Nov-Dec 2025" style="--tl-color-accent: #88398a;"}
 Development of branding guidelines and assets <br>
 Development of R packages and other resoursces to support the transition
 :::
